@@ -40,3 +40,6 @@ DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
 PRODUCT_PACKAGES += \
     SettingsProviderOverlayM62
+
+# Viper4android
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
